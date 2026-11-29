@@ -1,15 +1,14 @@
-# Healthcare, Public-Service, and Implementation Applications
+# Health and Public-Service Contexts
 
 ## Contents
 
 1. Safety and scope
-2. Multi-stakeholder job architecture
-3. Healthcare-specific circumstances
-4. Implementation workflow
-5. I-Corps integration
-6. Intervention adaptation
-7. Analysis displays
-8. Reporting and limitations
+2. Health-specific circumstances
+3. Equity matrix
+4. Reporting cautions
+5. The health reference point
+
+Sections 1 to 4 are this skill's guidance for studies in health settings. They are informed by the two health sources in the ledger but are not summaries of them; do not cite them to Christensen. Section 5 summarizes *Health for Hire*.
 
 ## 1. Safety and scope
 
@@ -19,37 +18,7 @@ Require clinical, ethical, regulatory, and implementation evidence in addition t
 
 Avoid framing nonadherence as an individual failure. Examine treatment burden, financial pressure, access, cognition, symptoms, trust, caregiving, transportation, digital access, stigma, and institutional design.
 
-## 2. Multi-stakeholder job architecture
-
-Map roles separately. A typical system may include:
-
-- patient/service user;
-- family member or unpaid caregiver;
-- peer supporter;
-- clinician/prescriber;
-- nurse/case manager/community worker;
-- scheduler/front desk/administrator;
-- clinic or service manager;
-- payer/funder/procurement decision maker;
-- IT, data, privacy, and support staff;
-- regulator or policy actor;
-- implementation team/researcher.
-
-For every role, identify:
-
-- circumstance and accountability;
-- desired progress/job;
-- practical, emotional, professional, social, financial, and ethical criteria;
-- decision rights and constraints;
-- current workflow, workaround, and non-action;
-- push, pull, habit/inertia, and anxiety;
-- adoption versus routine-use conditions;
-- value received and cost/risk borne;
-- dependencies and handoffs.
-
-Do not use a single “healthcare customer” label. The executor, beneficiary, buyer, user, and accountable decision maker are often different.
-
-## 3. Healthcare-specific circumstances
+## 2. Health-specific circumstances
 
 Probe only what is relevant and ethically approved:
 
@@ -66,138 +35,36 @@ Probe only what is relevant and ethically approved:
 
 Treat these as potential circumstances, constraints, or rival explanations—not automatic codes in every case.
 
-## 4. Implementation workflow
-
-### Step 1: Define the implementation question
-
-Specify whether the study examines reach, adoption, feasibility, acceptability, appropriateness, fidelity, adaptation, implementation cost, penetration, or sustainability. JTBD can help explain stakeholder mechanisms but does not replace measurement of these outcomes.
-
-### Step 2: State stakeholder hypotheses
-
-For each role, state:
-
-- proposed job;
-- current approach;
-- critical success criteria;
-- predicted adoption/use forces;
-- evidence that would disconfirm the hypothesis.
-
-### Step 3: Sample contrasts
-
-Include settings or roles with different workload, resources, authority, and experience. Include people who declined, discontinued, could not access, or informally adapted the intervention.
-
-### Step 4: Reconstruct real cases
-
-Ask each participant to walk through a recent episode. Compare formal workflow documents with enacted work. Observe handoffs and compensating behaviors where possible.
-
-### Step 5: Analyze cross-role fit
-
-Identify:
-
-- where one role's solution creates work for another;
-- where decision authority and implementation burden are separated;
-- where patient value conflicts with reimbursement or throughput;
-- where professional identity or perceived liability creates anxiety;
-- where first adoption succeeds but routine delivery fails;
-- where a local workaround preserves the core function;
-- where adaptation removes a necessary active ingredient.
-
-### Step 6: Connect to implementation outcomes
-
-Form testable explanations, for example:
-
-> When [circumstance], [role] is trying to [progress]. [Implementation strategy] may reduce [specific anxiety/barrier] and support [implementation outcome].
-
-Test this with implementation and outcome data rather than presenting it as proven.
-
-## 5. I-Corps integration
-
-The supplied mHealth study illustrates one possible combination: stakeholder hypotheses, customer-discovery interviews, and qualitative coding informed adaptation of an SMS-supported obesity intervention in community mental-health settings. It sampled six stakeholder groups nested within three categories (service consumers, clinician consumers, decision makers), conducted 29 interviews, and reported both shared and role-specific themes. Treat this as an empirical example, not a universal protocol.
-
-Use an I-Corps-style cycle:
-
-1. Define stakeholder and value-proposition hypotheses.
-2. Specify disconfirming evidence.
-3. Interview or observe real stakeholders in concrete episodes.
-4. Log expected versus observed findings.
-5. Revise the job, barrier, stakeholder, or value hypothesis.
-6. Decide whether to iterate, pivot, stop, or test again.
-7. Preserve the hypothesis history.
-
-Keep JTBD and I-Corps outputs distinct:
-
-| JTBD output | I-Corps output |
-|---|---|
-| Job/circumstance | Testable customer/problem hypothesis |
-| Alternatives and forces | Evidence from customer discovery |
-| Success criteria/outcomes | Value-proposition hypothesis |
-| Job statement/job map | Iteration or pivot decision |
-
-Avoid sales pitching during discovery interviews. Do not count surveys as equivalent to open-ended interviews when depth and follow-up are required.
-
-## 6. Intervention adaptation
-
-Separate:
-
-- **Core function:** mechanism or purpose that must be preserved.
-- **Form:** delivery channel, wording, timing, staffing, and workflow that may be adapted.
-- **Context:** local constraints and resources.
-- **Implementation strategy:** training, facilitation, reminders, supervision, incentives, technical support, or policy change.
-
-For each proposed adaptation, record:
-
-| Field | Question |
-|---|---|
-| Evidence | Which episodes and roles support it? |
-| Job/criterion | Which progress or success criterion does it address? |
-| Mechanism | How should it reduce a barrier or improve use? |
-| Core-function risk | Could it weaken efficacy or fidelity? |
-| Burden shift | Who gains work, cost, or risk? |
-| Equity effect | Who may become more or less able to participate? |
-| Safety/privacy | What new risk appears? |
-| Test | What feasibility, clinical, or implementation evidence is needed? |
-| Decision | Preserve, adapt, test, or reject |
-
-Do not recommend an MVP for clinical deployment without safety, ethics, and regulatory review. A prototype suitable for research discussion may not be suitable for patient care.
-
-## 7. Analysis displays
-
-### 7.1 Stakeholder job matrix
-
-Rows: roles. Columns: circumstance, job, success criteria, current approach, forces, authority, burden, value, handoff, evidence, conflict.
-
-### 7.2 Adoption-to-sustainment timeline
-
-Track awareness, evaluation, approval, onboarding, first delivery/use, repeated delivery/use, adaptation, maintenance, and discontinuation. Mark Big Hire and Little Hire separately.
-
-### 7.3 Handoff map
-
-For each handoff, record sender, receiver, information/resource, success criterion, failure mode, workaround, and downstream consequence.
-
-### 7.4 Equity matrix
+## 3. Equity matrix
 
 Compare circumstances and barriers across access, language, disability, income, geography, caregiving, digital connectivity, stigma, and institutional trust where relevant. Do not use demographic categories as job definitions; use them to examine unequal circumstances and consequences.
 
-## 8. Reporting and limitations
+## 4. Reporting cautions
 
-Report:
-
-- stakeholder groups and who was not represented;
-- site and policy context;
-- how JTBD constructs and I-Corps activities were operationalized;
-- interview count by role and episode type;
-- analytic method beyond the JTBD label;
-- adaptations linked to evidence;
-- implementation and clinical outcomes kept separate;
-- dissent, nonadoption, abandonment, and unintended effects;
-- privacy, burden, safety, and equity implications;
-- transfer conditions to other settings.
+Report the analytic method beyond the JTBD label, who was not represented, and the privacy, burden, safety, and equity implications of any design suggestion.
 
 Avoid:
 
-- inferring clinical benefit from stakeholder enthusiasm;
-- treating decision-maker approval as patient adoption;
-- treating enrollment as repeated use;
+- inferring clinical or public-health benefit from participants' enthusiasm;
+- treating willingness or sign-up as repeated use;
 - assuming all barriers can be solved by product design;
-- generalizing one site's job system to all health systems;
-- using commercial case claims as clinical effectiveness evidence.
+- generalizing one setting's findings to other health systems;
+- inferring clinical effectiveness from case descriptions or commercial success alone; where a source cites clinical studies, appraise those studies separately.
+
+## 5. The health reference point
+
+*Health for Hire* (Christensen, Fogg, & Waldeck, 2017) applies the progress-in-circumstance lens to health behavior. Its starting point is that people act, or do nothing, to make progress by their own priorities in their circumstances; health goals compete with the jobs people are already trying to do.
+
+The paper introduces the **health reference point**: the level of mental, emotional, and physical health people believe possible or necessary to make the progress they seek, at a particular life juncture, given their circumstances and the trade-offs they are willing to make. Its Table 1 sets out what shapes the reference point (circumstances and acceptable trade-offs), how a person measures against it (how I feel, what I can do, clinical statistics), what triggers a reassessment (an assessment event such as a health crisis or scare, medical guidance and fads, or a change in capabilities, aspirations, or other circumstances), and what then changes: a person who finds themselves more than healthy enough may raise their expectations or slide back; one who is less than healthy enough may struggle to reach the reference point or lower it; one who is still healthy enough keeps going and appreciates the progress made.
+
+Two further points from the same paper bear on analysis:
+
+- **Health is a need, not a job.** *Health for Hire* (note 7) says that *The Innovator's Prescription* (2009) attributed people's failure to act in the interest of their health to the notion that health is "a job that nobody has", and that the authors' view has since changed: their current hypothesis is that health is a type of need, not a job, so people cannot have or lack "the job of health", and self-defeating health behavior must have other causes. Between the two, *Competing Against Luck* (2016, ch. 10) gives as an example that the job of most people is to be so healthy that they do not have to think about health. The 2009 book itself treats becoming and remaining healthy as a job, one that only a minority of people prioritize until they become sick. So the three sources say three different things: a job that people prioritize or not depending on their situation (2009), a job most people have (2016), and a need rather than a job (2017, the authors' stated current hypothesis). A thesis that cites more than one should say which position it takes. This is why "the job is health" is rejected as too broad in `theory-and-variants.md`.
+- **What competes with healthy behavior.** For one job in a person's life, the paper sorts the solutions a person might hire into health-detracting, health-neutral, and health-promoting (its Table 2). The competition for a health behavior is anything that does the same job; it is not limited to other health services, though those can compete too. The paper adds that only the person can ultimately identify the set of solutions competing for their attention, so take the list of competitors from participants' accounts rather than from the researcher's assumptions.
+
+When using it as a category (the four points below are this skill's coding advice, reasoned from the paper, not statements in it):
+
+- Code what the participant treats as "healthy enough" for the progress they seek, and the trade-offs they accept. The participant's own benchmark may include clinical numbers they care about; what is excluded is a standard imposed by the researcher or a clinician.
+- Keep it distinct from knowledge of risk and from intention to act.
+- Whether to code the paper's other elements (for example the assessment event) as separate categories is the researcher's decision; the paper presents them as parts of one table, not as a coding scheme.
+- The paper is a conceptual white paper framed around chronic disease care in the United States, with cases from the United States and Britain. Applying the concept to another health topic or population is an extension the thesis should state and justify.

@@ -26,16 +26,10 @@
 | Emotional dimension | | | |
 | Social dimension | | | |
 | Current/competing solution | | | |
-| Success criterion/outcome | | | |
+| Success criterion | | | |
 
 ## Setting, case boundary, and unit of analysis
 
-
-## Stakeholder roles
-
-| Role | Executor/buyer/user/gatekeeper/implementer/affected party | Why sampled | Expected contrast |
-|---|---|---|---|
-| | | | |
 
 ## Sampling matrix
 

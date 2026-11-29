@@ -34,9 +34,9 @@ Use this sequence:
 
 1. **Problem with product/person segmentation:** Explain why the study needs an episode- and circumstance-sensitive lens.
 2. **Shared JTBD proposition:** Define the minimal common core.
-3. **Variant genealogy:** Distinguish Christensen, Ulwick/ODI, Wunker, and Anthony; identify I-Corps and disruption as adjacent.
+3. **Formulation used:** State that the study uses Christensen's formulation and identify disruption theory as adjacent, not part of JTBD. Other formulations exist outside this skill's corpus; if the thesis discusses them, cite them from their own sources.
 4. **Selected formulation:** Explain why it best fits the research question.
-5. **Construct definitions:** Define job/progress, circumstance, dimensions, solutions, forces, outcomes, and stakeholder roles as applicable.
+5. **Construct definitions:** Define job/progress, circumstance, dimensions, solutions, forces, and success criteria as applicable.
 6. **Proposed relationships:** State mechanism expectations or sensitizing questions without overstating them.
 7. **Boundary conditions:** Identify actor, setting, episode, institutional constraint, and time horizon.
 8. **Conceptual framework:** Show only relationships the study will examine.
@@ -44,7 +44,7 @@ Use this sequence:
 
 ### Variant-rationale sentence pattern
 
-> This study adopts [formulation] as its primary JTBD formulation because the research question concerns [phenomenon]. It uses [secondary formulation] only for [bounded purpose] and does not treat [adjacent approach] as interchangeable with JTBD.
+> This study adopts Christensen's formulation of JTBD, progress sought in a circumstance, because the research question concerns [phenomenon]. It does not treat disruption theory or journey mapping as part of JTBD.
 
 ## 3. Methods chapter structure
 
@@ -53,7 +53,7 @@ Report:
 1. Research paradigm/logic and qualitative, mixed, or longitudinal design.
 2. Role of theory in sampling, questioning, and coding.
 3. Setting and case boundaries.
-4. Unit of analysis: job episode and any embedded stakeholder/system levels.
+4. Unit of analysis: job episode.
 5. Sampling strategy, contrast cells, recruitment, inclusion, and stopping review.
 6. Participant/site characteristics relevant to interpretation.
 7. Instrument development, pilot, and version changes.
@@ -77,7 +77,7 @@ For each candidate job:
 2. Circumstances and participants/cases represented.
 3. Functional, emotional, and social dimensions.
 4. Current solutions and alternatives.
-5. Success criteria/outcomes.
+5. Success criteria.
 6. Variation and boundary conditions.
 7. Negative case.
 
@@ -96,31 +96,6 @@ Organize by:
 - outcome and revision.
 
 Show push, pull, habit/inertia, and anxiety at the stage where each operated.
-
-### 4.3 Stakeholder-centered structure
-
-1. Within-role jobs.
-2. Within-role success criteria and forces.
-3. Cross-role dependencies.
-4. Aligned jobs.
-5. Conflicting jobs and cost/value shifts.
-6. System-level consequences.
-
-Do not collapse patient, clinician, manager, payer, and implementer into an average stakeholder.
-
-### 4.4 ODI-centered structure
-
-Report:
-
-- executor and core job;
-- job map;
-- outcome-statement development;
-- survey sample and transformation;
-- importance and satisfaction distributions;
-- opportunity scores with uncertainty/sensitivity;
-- segments and validation if performed;
-- qualitative explanations and negative cases;
-- implications separated from findings.
 
 ## 5. Discussion structure
 
@@ -173,7 +148,7 @@ Avoid changing a participant's desired progress into a product prescription with
 
 ### Construct integrity
 
-- Keep job, circumstance, outcome, solution, activity, and stakeholder separate.
+- Keep job, circumstance, outcome, solution, and activity separate.
 - State the JTBD variant and do not drift between definitions.
 - Show how raw evidence becomes a job statement.
 
@@ -194,7 +169,7 @@ Avoid changing a participant's desired progress into a product prescription with
 
 | Reporting domain | Artifact produced by this skill |
 |---|---|
-| Research team, reflexivity, relationship with participants | Reflexive memos (analysis section 11), positionality heading in the design canvas |
+| Research team, reflexivity, relationship with participants | Reflexive memos (analysis section 9), positionality heading in the design canvas |
 | Theoretical framework and methodological orientation | Primary formulation and rationale; the variant-rationale sentence pattern in section 2 |
 | Participant selection, setting, non-participation | Sampling matrix and contrast cells; recruitment and consent section of the canvas |
 | Data collection, interview guide, pilot, repeat interviews, saturation | Instrument versions, pilot checklist, stopping review |
@@ -212,10 +187,9 @@ Avoid changing a participant's desired progress into a product prescription with
 
 Completing either checklist does not discharge the JTBD-specific reporting this skill requires. Report additionally:
 
-- which formulation is primary, and the boundary if a secondary one is used;
-- operational definitions distinguishing job, circumstance, need, outcome, solution, and activity;
-- how job episodes were bounded, and how many episodes each participant contributed;
-- for any ODI phase: outcome-statement development, scale and transformation, threshold, and sensitivity.
+- which formulation the study uses;
+- operational definitions distinguishing job, circumstance, need, success criterion, solution, and activity;
+- how job episodes were bounded, and how many episodes each participant contributed.
 
 ## 7. Evidence and citation rules
 
@@ -253,7 +227,6 @@ Do not cite a secondary briefing for a definition available in the primary sourc
 Use explicit attribution:
 
 - “Christensen and colleagues conceptualize…”
-- “Ulwick's ODI method proposes…”
 - “The present participants described…”
 - “The analysis interprets this pattern as…”
 - “This implication remains to be tested…”
@@ -273,12 +246,10 @@ Adapt only applicable limitations:
 
 - Purposive contrast sampling supports analytic depth but not prevalence estimates.
 - Hard-to-reach nonconsumers or failed users may be underrepresented.
-- Role-based samples may miss invisible informal caregivers, brokers, or affected parties.
 
 ### Data generation
 
 - Recall windows, social desirability, and interviewer prompts can reshape accounts.
-- Observation may capture action without private motivation.
 - Focus-group interaction may suppress sensitive disagreement.
 - Translation can alter distinctions among job, need, goal, and emotion.
 
@@ -288,18 +259,9 @@ Adapt only applicable limitations:
 - Job statements condense heterogeneous episodes and may obscure minority patterns.
 - Researcher familiarity with a proposed solution can bias interpretation.
 
-### ODI/quantitative
-
-- Outcome wording and scale transformation materially affect scores.
-- The threshold of 10 is method-specific and not an inferential cutoff.
-- Aggregate importance and satisfaction can conceal heterogeneous segments.
-- Data-driven clusters may be unstable or sample-specific.
-- Commercial case success claims in the source corpus are not independent effectiveness trials.
-
 ### Application
 
 - A well-described job does not demonstrate that a proposed intervention is feasible, safe, effective, equitable, or disruptive.
-- Stakeholder alignment in one site may depend on local financing, policy, staffing, or workflow.
 
 ## 9. Audit trail
 
@@ -315,7 +277,7 @@ Maintain:
 8. Case summaries and episode-boundary decisions.
 9. Code merge/split and job-statement decision logs.
 10. Negative-case and rival-explanation log.
-11. Quantitative cleaning, transformations, scripts, and sensitivity runs.
+11. Any counts reported, with the unit counted.
 12. Claim-evidence table.
 13. Deviations and rationale.
 14. Researcher reflexive memos.
@@ -324,6 +286,6 @@ Exclude identifiable keys from the analytic audit package.
 
 ## 10. Final review checklist
 
-Use `assets/jtbd-quality-gate-checklist.md`. It merges the checks that were previously duplicated here and in `SKILL.md` into one auditable file with an evidence-location column, grouped as: theory and constructs (A), design and sampling (B), data generation (C), analysis (D), quantification (E), claims and writing (F), ethics and citation (G).
+Use `assets/jtbd-quality-gate-checklist.md`. It merges the checks that were previously duplicated here and in `SKILL.md` into one auditable file with an evidence-location column, grouped as: theory and constructs (A), design and sampling (B), data generation (C), analysis (D), claims and writing (F), ethics and citation (G). Some item numbers are unused.
 
-Complete it with locations rather than ticks, mark any `n/a` with a reason, and file it in the audit trail (section 9, item 13). Do not restate the checks here — a second copy will drift from the first.
+Complete it with locations rather than ticks, mark any `n/a` with a reason, and file it in the audit trail (section 9). Do not restate the checks here — a second copy will drift from the first.

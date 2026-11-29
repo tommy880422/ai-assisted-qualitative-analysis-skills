@@ -26,6 +26,22 @@ Retrieval order: when a plain-text extract of a book sits beside it, keyword-sea
 
 - Chapter 7: epistemological orientation, disciplinary focus, order, time, intensity, expression, individuals versus groups, content analysis, quantitative summaries, and software.
 
+`Flick-2014-The SAGE handbook of qualitative data analysis.pdf`
+
+- Chapter 21 (Barbour, Analysing focus groups): interaction and content, transcription, group composition and moderator effects, comparison, and analysing difficult passages.
+
+## Online Focus-Group Sources
+
+Used for `online-focus-groups.md`.
+
+- `Hall-2020-Focus groups.pdf`, Chapter 7: synchronous (text-based and videoconferencing) and asynchronous online focus groups, group size, ethics, and a videoconferencing example.
+- `Krueger-2015-Focus groups - A practical guide for applied research.pdf`, Chapter 11: telephone, chat-room, and bulletin-board focus groups, technology, and moderating.
+- `Stewart-2015-Focus groups - Theory and practice.pdf`, Chapter 9: virtual focus groups, synchronous and asynchronous formats, recruitment.
+- `Barbour-2018-Doing focus groups.pdf`, Chapter 4 (teleconferencing, video-conferencing, and online focus groups), with passages in Chapters 7 and 8 on ethics and on participants' terms.
+- `Flick-2014-The SAGE handbook of qualitative data analysis.pdf`, Chapter 31: analysing virtual data; technological context and traceability of quotations.
+
+Passages in these chapters cover different media, and several deal mainly with text-based groups; check which medium a passage is about before citing it. The books date from 2014 to 2020. Flick's Chapter 31 is by Marotzki, Holze, and Verständig. See the cautions at the top of `online-focus-groups.md`.
+
 ## Advanced and Culturally Responsive Sources
 
 `Fern-2001-Advanced focus group research.pdf`

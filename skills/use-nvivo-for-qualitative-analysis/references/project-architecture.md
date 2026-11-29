@@ -44,3 +44,25 @@ Avoid personal names in object labels when disclosure is a risk.
 - preserve exchange exports when long-term portability matters.
 
 Never experiment on the sole live project.
+
+## Mac Version Limits
+
+The book notes these differences, most of them in its "For the Mac user" boxes (Mortelmans, 2025; printed pages). They describe the version the book was written for; confirm against the installed version before relying on any of them.
+
+Not available on Mac:
+
+- the Framework Matrix (p. 118);
+- Dynamic Sets (p. 129);
+- the Cluster Analysis tab of the Word Frequency Query (p. 156);
+- the Compound Query (p. 157);
+- the Group Query (p. 161);
+- user information as a criterion in queries (p. 145), including adding users to a Matrix Coding Query to compare coders (p. 154);
+- a save reminder (p. 41);
+- the interface in Portuguese or Simplified Chinese (p. 31).
+
+Works differently on Mac:
+
+- file types cannot be mixed in one import (p. 43);
+- a classification sheet cannot be imported from Excel; save it as CSV first (p. 110);
+- the "spread to" option is not shown in the query definition; context is opened from the results (p. 137);
+- a project can be saved only in the Mac format, not converted to the Windows or server formats (p. 179). For teams on mixed systems the book advises that the person managing the team project work on the Windows version (p. 254).

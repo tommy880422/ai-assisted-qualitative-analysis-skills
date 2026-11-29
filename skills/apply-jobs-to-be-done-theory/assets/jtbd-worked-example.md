@@ -1,6 +1,6 @@
-# Worked Example: One Episode from Transcript to Opportunity Score
+# Worked Example: One Episode from Transcript to Evidence Row
 
-> **THIS IS A CONSTRUCTED TEACHING EXAMPLE. THE PARTICIPANT, QUOTATIONS, RATINGS, AND SCORES ARE INVENTED.**
+> **THIS IS A CONSTRUCTED TEACHING EXAMPLE. THE PARTICIPANT AND QUOTATIONS ARE INVENTED.**
 > Nothing here is data. Do not cite it, do not reuse its job statements as findings, and do not carry its
 > stakeholder categories into a real study as predetermined truth. It exists to show the shape of the
 > evidence chain, not its content. Replace every cell with your own corpus before any analysis.
@@ -21,8 +21,7 @@ three different people, which is where most JTBD analyses collapse.
 | Episode boundary | 從出院前一日的出院準備說明，到返家後第 10 天第一次回診 |
 | Unit of analysis | 此一 job episode，而非「照顧者」這個人 |
 
-Note the executor is not the patient. Under Christensen's sense the executor is whoever seeks the progress;
-if this study used Ulwick's ODI instead, the buyer's financial outcomes would be a separate interview.
+Note the executor is not the patient. Under Christensen's sense the executor is whoever seeks the progress.
 
 ## 2. Segment and code close to the data
 
@@ -72,49 +71,18 @@ Check it against the section 5.3 rejection list: no product named ✓; carries c
 
 Status: `provisional` (one case). Analytic confidence: `low`. Both are required — they are different axes.
 
-## 5. Convert to Ulwick grammar, if the study has an ODI phase
-
-Job statement — `[verb] + [object] + [contextual clarifier]`:
-
-> 「銜接出院後的用藥與回診安排」
-
-Desired outcomes — `[direction] + [metric] + [object of control] + [clarifier]`:
-
-| Draft | Verdict |
-|---|---|
-| 「讓出院衛教更容易理解」 | ✗ 形容詞未定義，且不可評分 |
-| 「減少確認下一次服藥時間所需的時間」 | ✓ |
-| 「降低漏服任一劑量的可能性」 | ✓ |
-| 「減少確認用藥時間的時間並降低詢問護理站的尷尬」 | ✗ 一句兩個 outcome，必須拆開 |
-
-## 6. Rate and score, with the scale declared
-
-Scale: 受訪者以 1–5 評定重要度與滿意度；轉換規則為「評 4 或 5 的百分比 ÷ 10」，得 0–10 輸入。
-
-| outcome | importance | satisfaction | opportunity |
-|---|---:|---:|---:|
-| 降低漏服任一劑量的可能性 | 8.6 | 3.1 | 14.1 |
-| 減少確認下一次服藥時間所需的時間 | 7.2 | 4.8 | 9.6 |
-
-Reproduce with:
-
-```bash
-python3 scripts/calculate_odi_scores.py outcomes.csv
-```
-
-Both inputs are 0–10, so the opportunity score runs 0–20 and the underserved threshold of 10 sits inside
-that range. The first outcome clears it; the second does not. With one constructed case behind them these
-numbers mean nothing — real scores need the sampling frame, n, response rate, and a sensitivity run.
-
-## 7. Look for the negative case before believing any of it
+## 5. Look for the negative case before believing any of it
 
 Rival explanations to test, recorded in `rival_explanation`: 照顧者本身是行政職、習慣做表格（則自製行為
-反映職業習慣而非方案不足）；或護理站電話等待過久（則問題是 access，不是 job）。
+反映職業習慣而非方案不足）；或護理站電話等待過久。後者不能直接當成「只是可近性問題、與用途無關」：
+取得與使用上的障礙本來就在用途分析的範圍內，要分辨困難來自衛教資料不合用、求助的成本，還是兩者都有。
 
-Negative case to hunt: 同樣情境但**未**自製任何工具、也未漏服的照顧者。If found, the candidate job is
-either too narrow or the circumstance is doing less work than claimed.
+Negative case to hunt: 同樣情境但**未**自製任何工具、也未漏服的照顧者。Finding one does not by itself refute the
+candidate job, because one job can be done by different solutions. Check whether that person was seeking the same
+progress and what they hired instead. What it would refute is a claim that the job requires a self-made tool,
+which is a claim about a solution, not about the job.
 
-## 8. The resulting evidence row
+## 6. The resulting evidence row
 
 ```csv
 case_id,episode_id,stakeholder_role,evidence_type,evidence_excerpt,source_locator,circumstance,desired_progress,current_solution,candidate_job_statement,confidence,rival_explanation

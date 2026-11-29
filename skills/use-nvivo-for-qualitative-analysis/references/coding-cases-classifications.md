@@ -23,7 +23,7 @@
 6. Assign attributes once through the classification structure.
 7. Audit that no text is assigned to the wrong case.
 
-For focus groups, distinguish participant cases from group-level file classifications. Preserve speaker identity and group context.
+For focus groups, create cases and case classifications at two levels, the group and the individual participant, and keep the two sets of cases in separate folders (Mortelmans, 2025, ch. 15, pp. 185, 192). Code the whole transcript to the group case and each contribution to the participant's case. The book advises using case classifications for interviews and focus groups and keeps file classifications mainly for literature reviews (ch. 9). Preserve speaker identity and group context.
 
 ## Coding Workflow
 
